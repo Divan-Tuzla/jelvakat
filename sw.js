@@ -19,7 +19,7 @@
 // Verzija keša se mijenja sa svakom novom verzijom app-a. Stari keš se briše.
 // ════════════════════════════════════════════════════════════════════════════
 
-const CACHE_VERSION = 'jv-v3.11.4';
+const CACHE_VERSION = 'jv-v3.12.0';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
@@ -29,7 +29,10 @@ const APP_SHELL = [
   './index.html',
   './manifest.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './privatnost.html'    // v3.12.0: politika privatnosti radi i bez mreže
+  // 404.html NIJE ovdje (audit 15.11.2026.): keširanu je niko ne poslužuje (bez mreže nepoznata
+  // putanja dobija tekst 503), a addAll je sve ili ništa: fajl koji ne vrati 200 ruši instalaciju.
 ];
 
 // Lokalni fontovi — pre-keširaju se pri instalaciji, posluživani cache-first
