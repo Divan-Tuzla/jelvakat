@@ -17,7 +17,7 @@ Aplikacija nema korisničke naloge, reklame ni praćenje. Izvan uređaja odlaze 
 
 ## Izvori i licence
 
-- Lokalna vaktija za Bosnu i Hercegovinu i Sandžak: [vaktija.ba](https://vaktija.ba), uz dozvolu.
+- Lokalna vaktija za Bosnu i Hercegovinu i Sandžak: [vaktija.ba](https://vaktija.ba).
 - Vremenska prognoza: [Open-Meteo](https://open-meteo.com) (CC BY 4.0).
 - Naziv mjesta: [Nominatim](https://nominatim.openstreetmap.org), podaci © [saradnici OpenStreetMapa](https://www.openstreetmap.org/copyright) (ODbL).
 - Kapi kiše na staklu: prilagođeno iz shadera „Heartfelt” (Martijn Steinrucken, BigWings, 2017, [shadertoy.com/view/ltffzl](https://www.shadertoy.com/view/ltffzl)), pod licencom [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/); prilagođeni dio ostaje pod istom licencom.
